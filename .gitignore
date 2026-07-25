@@ -1,0 +1,21 @@
+# competition data — redistribution isn't allowed, get it from Kaggle
+muraqqamchallenge/
+*.csv.gz
+train.csv
+test.csv
+
+# generated probability artifacts (~6 MB per model) and checkpoints
+artifacts_ens/
+*.npy
+*.safetensors
+*.bin
+
+# generated submissions (repo root only — results/ is tracked)
+/submission*.csv
+/sub_*.csv
+
+# local
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.token
